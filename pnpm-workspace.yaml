@@ -4,6 +4,7 @@ allowBuilds:
   esbuild: true
 overrides:
   brace-expansion: '>=5.0.9'
+  cross-spawn: '>=7.1.1'
   defu: '>=6.1.7'
   esbuild: '>=0.25.0'
   flatted: '>=3.4.2'
@@ -11,11 +12,13 @@ overrides:
   katex: '>=0.18.2'
   kysely: '>=0.28.17'
   lodash: '>=4.18.1'
-  minimatch: '>=9.0.7'
+  minimatch: '>=11.0.10'
   next: '>=16.4.6'
   picomatch: '>=4.0.4'
   postcss: '>=8.5.23'
+  semver@7: '>=7.8.6'
   tinypool: '>=2.1.2'
+  ws: '>=8.23.0'
   yaml: '>=2.8.3'
 onlyBuiltDependencies:
   - esbuild
