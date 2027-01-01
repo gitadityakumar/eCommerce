@@ -37,7 +37,7 @@
     "@react-pdf/renderer": "^4.3.2",
     "@tabler/icons-react": "^3.35.0",
     "@tanstack/react-table": "^8.21.3",
-    "better-auth": "^1.6.26",
+    "better-auth": "^1.7.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
