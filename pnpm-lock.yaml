@@ -179,7 +179,7 @@ overrides:
   postcss-selector-parser: '>=7.1.8'
   semver@7: '>=7.8.6'
   tinypool: '>=2.1.2'
-  ws: '>=8.23.0'
+  ws: '>=8.23.4'
   yaml: '>=2.8.3'
 
 pnpmfileChecksum: sha256-RKMofzDrH21L2HHjnOXC+Z71LkttmEm8N0YBBWLz4/4=
@@ -279,8 +279,8 @@ importers:
         specifier: ^11.1.1
         version: 11.1.1
       ws:
-        specifier: '>=8.23.0'
-        version: 8.23.2
+        specifier: '>=8.23.4'
+        version: 8.23.4
       zeptomail:
         specifier: ^7.0.0
         version: 7.0.2
@@ -4347,8 +4347,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.23.2:
-    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -8499,7 +8499,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.23.2: {}
+  ws@8.23.4: {}
 
   xml-name-validator@5.0.0: {}
 
